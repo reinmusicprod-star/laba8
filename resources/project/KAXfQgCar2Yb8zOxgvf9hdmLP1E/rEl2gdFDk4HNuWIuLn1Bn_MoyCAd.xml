@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Info Type="Shutdown" Visible="0" Icon="" File="scripts/deinit/unload_workspace.m" Name="unload_workspace">
+    <Extension Value="f6d8b420-23d3-464d-ae0a-8f3009168ce7" Name="ShutdownPrev"/>
+</Info>
