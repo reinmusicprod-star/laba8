@@ -1,5 +1,5 @@
 % Загрузка данных из Simulink
-out = sim('untitled1');
+out = sim('Main_model');
 
 % ===== ИЗВЛЕЧЕНИЕ ДАННЫХ =====
 if isa(out.x, 'timeseries')
@@ -29,7 +29,7 @@ cart_height = 0.2;
 % Определяем реальную длительность симуляции
 if length(t) > 1
     sim_duration = t(end) - t(1);
-else
+else   
     sim_duration = length(xc) * 0.01; % оценка, если нет времени
 end
 
