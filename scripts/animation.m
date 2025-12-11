@@ -1,9 +1,9 @@
 % Загрузка данных из Simulink
-out = sim('Main_model');
+out = sim('Try_another');
 
 % ===== ИЗВЛЕЧЕНИЕ ДАННЫХ =====
 if isa(out.x, 'timeseries')
-    xc = out.x.Data;
+    xc = out.x.Data
     phi = out.phi.Data;
     t = out.x.Time;
 else

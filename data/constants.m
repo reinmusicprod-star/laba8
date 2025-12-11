@@ -1,16 +1,23 @@
 mSt=2
-mK=2
+mK=2;
 l=0.5
 g=9.8
 F=5;
 F2 = 2;
 Lm=520e-6
 Rm=14,9
-kn=455
-km=21
-J_motor=500
+kn=(455/60)*2*3.14
+km=21e-3
+J_motor=500e-6;
 Msopr=0.3
 i_gear=100
 J_gear=24e-6
 koef_sopr_speed_gear=0.05;
 Rwheel=0.01
+Ix=62e-3
+
+piG=1;
+piI=0;
+piD=0;
+K1=1;
+K2=1;
